@@ -1,0 +1,42 @@
+# MotionBridge Downloads
+
+Download the MotionBridge **0.864.5 public preview** for your phone and computer. Start the computer companion, connect both devices to the same Wi-Fi network, then open **Connection** on your phone and enter the pairing key shown on the computer.
+
+[View releases](https://github.com/Sasha2002s/MotionBridge-Release/releases) · [MotionBridge website](https://sasha2002s.github.io/MotionBridge/)
+
+| Platform | Download |
+| --- | --- |
+| iOS | [Standard IPA](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.864.5/MotionBridge-iOS.ipa) · [Pro IPA](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.864.5/MotionBridge-Pro-iOS.ipa) |
+| Android | [Standard APK](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.864.5/MotionBridge-Android.apk) · [Pro APK](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.864.5/MotionBridge-Pro-Android.apk) |
+| macOS | [Universal ZIP for Apple silicon and Intel](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.864.5/MotionBridge-macOS-Preview.zip) |
+| Windows x64 | [Complete ZIP](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.864.5/MotionBridge-Windows-x64.zip) · [Standalone EXE for basic control](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.864.5/MotionBridge-Windows-x64.exe) |
+
+[Download all four platforms](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.864.5/MotionBridge-Downloads.zip) · [SHA-256 checksums](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.864.5/SHA256SUMS.txt)
+
+## iOS
+
+Download `MotionBridge-iOS.ipa` (Standard) or `MotionBridge-Pro-iOS.ipa`. These preview IPAs need to be signed during installation with your own Apple Account. Follow your chosen tool’s setup guide and enable Developer Mode if prompted.
+
+- [AltStore Classic](https://faq.altstore.io/altstore-classic/your-altstore) offers free sideloading via AltServer. Open **My Apps**, tap **+**, and select the IPA. Use **Refresh All** before expiration.
+- [SideStore](https://docs.sidestore.io/docs/installation/install) offers free sideloading and on-device refreshing after initial setup. Add the IPA in **My Apps** and follow SideStore’s connection and refresh instructions.
+- [Sideloadly](https://sideloadly.io/) installs IPAs from Windows or macOS. Connect your device, select the IPA, sign in with your Apple Account, and start the installation.
+
+**Free Apple Account expiration:** Refresh or reinstall within seven days of signing. If you sign and install on Monday, the installed app expires the following Monday at about the same time. The IPA file itself has no fixed expiration date. [Apple’s provisioning limits](https://developer.apple.com/help/account/basics/about-your-developer-account)
+
+Widget and Live Activity availability depends on the sideloading tool and the capabilities it can sign for your account.
+
+## Android
+
+Open the Standard or Pro APK on your phone. Allow the app you opened it from to install unknown apps if Android prompts you. After installation, you can turn that permission back off. Install future updates over the same edition to keep your data.
+
+## macOS
+
+Extract the preview ZIP and move `MotionBridgeMac.app` to **Applications**. This ad hoc signed build is unnotarized. For this preview, follow [Apple’s instructions for opening an app from an unidentified developer](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac).
+
+## Windows
+
+Extract the complete ZIP and run `MotionBridge.Windows.exe` from the extracted folder. Keep the companion folders alongside it for video encoding, voice effects, and camera support. The standalone EXE is also available for basic control.
+
+## Verify the files
+
+Download the checksum list from the release. From the download folder, run `shasum -a 256 -c SHA256SUMS.txt` on macOS, or use `Get-FileHash .\MotionBridge-Windows-x64.zip -Algorithm SHA256` in Windows PowerShell and compare the result with the ZIP entry. If you downloaded only some files, compare the entries for those files.
