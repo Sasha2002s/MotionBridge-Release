@@ -6,7 +6,7 @@ Download the MotionBridge **0.864.5 public preview** for your phone and computer
 
 | Platform | Download |
 | --- | --- |
-| iOS | [Standard IPA](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.864.5/MotionBridge-iOS.ipa) · [Pro IPA](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.864.5/MotionBridge-Pro-iOS.ipa) |
+| iOS | [Standard IPA](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.864.5/MotionBridge-iOS.ipa) · [Pro IPA](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.864.5/MotionBridge-Pro-iOS.ipa) · [Installation guide](ios-guide/) |
 | Android | [Standard APK](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.864.5/MotionBridge-Android.apk) · [Pro APK](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.864.5/MotionBridge-Pro-Android.apk) |
 | macOS | [Universal ZIP for Apple silicon and Intel](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.864.5/MotionBridge-macOS-Preview.zip) |
 | Windows x64 | [Complete ZIP](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.864.5/MotionBridge-Windows-x64.zip) · [Standalone EXE for basic control](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.864.5/MotionBridge-Windows-x64.exe) |
