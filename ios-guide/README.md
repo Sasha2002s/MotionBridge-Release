@@ -17,14 +17,14 @@ On your iPhone or iPad, choose one edition and save the IPA to **Files**.
 
 | Edition | Download |
 | --- | --- |
-| Standard | [MotionBridge-iOS.ipa](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.864.5/MotionBridge-iOS.ipa) |
-| Pro | [MotionBridge-Pro-iOS.ipa](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.864.5/MotionBridge-Pro-iOS.ipa) |
+| Standard | [MotionBridge-iOS.ipa](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.865/MotionBridge-iOS.ipa) |
+| Pro | [MotionBridge-Pro-iOS.ipa](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.865/MotionBridge-Pro-iOS.ipa) |
 
 Keep AltServer running and your device connected. In AltStore, open **My Apps → +**, choose the IPA from **Downloads**, and wait for MotionBridge to appear on your Home Screen.
 
 ## 3. Pair with your computer
 
-Run the [Mac or Windows companion](../README.md) on your computer. Connect both devices to the same Wi-Fi network. In MotionBridge on your phone, open **Connection → Set up & connect**, enter the pairing key shown on the computer, and tap **Connect**.
+Run the [Mac or Windows companion](../README.md) on your computer. Connect both devices to the same Wi-Fi network. In MotionBridge on your phone, open **Connection → Nearby computers** and select your computer. Compare the six-digit code on both devices, then choose **Allow** on the computer.
 
 ## Keep the app working
 
