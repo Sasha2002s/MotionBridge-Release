@@ -42,8 +42,8 @@ Download one of the IPAs below on your iPhone or iPad and save it to **Files**.
 
 | Edition | Download |
 | --- | --- |
-| Standard | [MotionBridge-iOS.ipa](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.865/MotionBridge-iOS.ipa) |
-| Pro | [MotionBridge-Pro-iOS.ipa](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.865/MotionBridge-Pro-iOS.ipa) |
+| Standard | [MotionBridge-iOS.ipa](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.868/MotionBridge-iOS.ipa) |
+| Pro | [MotionBridge-Pro-iOS.ipa](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.868/MotionBridge-Pro-iOS.ipa) |
 
 With Wi-Fi and **LocalDevVPN** connected, open **AltStore Classic → My Apps**, tap **+**, and select the downloaded IPA.
 
