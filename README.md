@@ -1,19 +1,19 @@
 # MotionBridge Downloads
 
-Download the MotionBridge **0.868 public preview** for your phone and computer. Open MotionBridge on both devices and connect them to the same Wi-Fi network. On iPhone, select your computer under **Connection → Nearby computers** and approve the matching code on the computer. On Android, enter the pairing key shown on the computer.
+Download the MotionBridge **0.870 public preview** for your phone and computer. Open MotionBridge on both devices and connect them to the same Wi-Fi network. On iPhone, select your computer under **Connection → Nearby computers** and approve the matching code on the computer. On Android, enter the pairing key shown on the computer.
 
 [View releases](https://github.com/Sasha2002s/MotionBridge-Release/releases) · [MotionBridge website](https://sasha2002s.github.io/MotionBridge/)
 
-> **Android upgrade warning** — Both 0.868 APKs use a new signing key. If you have an earlier version, back up your data before uninstalling it. Uninstalling may erase local data and saved pairings.
+> **Android upgrade warning** — Both 0.870 APKs use a new signing key. If you have an earlier version, back up your data before uninstalling it. Uninstalling may erase local data and saved pairings.
 
 | Platform | Download |
 | --- | --- |
-| iOS | [Standard IPA](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.868/MotionBridge-iOS.ipa) · [Pro IPA](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.868/MotionBridge-Pro-iOS.ipa) · [Installation guide](ios-guide/) |
-| Android | [Standard APK](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.868/MotionBridge-Android.apk) · [Pro APK](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.868/MotionBridge-Pro-Android.apk) |
-| macOS | [Universal ZIP for Apple silicon and Intel](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.868/MotionBridge-macOS-Preview.zip) |
-| Windows x64 | [Complete ZIP](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.868/MotionBridge-Windows-x64.zip) · [Standalone EXE for basic control](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.868/MotionBridge-Windows-x64.exe) |
+| iOS | [Standard IPA](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.870/MotionBridge-iOS.ipa) · [Pro IPA](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.870/MotionBridge-Pro-iOS.ipa) · [Installation guide](ios-guide/) |
+| Android | [Standard APK](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.870/MotionBridge-Android.apk) · [Pro APK](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.870/MotionBridge-Pro-Android.apk) |
+| macOS | [Universal ZIP for Apple silicon and Intel](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.870/MotionBridge-macOS-Preview.zip) |
+| Windows x64 | [Complete ZIP](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.870/MotionBridge-Windows-x64.zip) · [Standalone EXE for basic control](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.870/MotionBridge-Windows-x64.exe) |
 
-[Download all four platforms](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.868/MotionBridge-Downloads.zip) · [SHA-256 checksums](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.868/SHA256SUMS.txt)
+[Download all four platforms](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.870/MotionBridge-Downloads.zip) · [SHA-256 checksums](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.870/SHA256SUMS.txt)
 
 ## iOS
 
