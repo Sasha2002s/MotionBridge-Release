@@ -1,0 +1,72 @@
+{
+  "name": "MotionBridge",
+  "subtitle": "Control your Mac or Windows PC from iPhone and iPad.",
+  "description": "Install MotionBridge Standard or Pro and receive updates through AltStore Classic. Choose the same edition each time to keep your setup.",
+  "iconURL": "https://sasha2002s.github.io/MotionBridge/assets/icon.png",
+  "website": "https://sasha2002s.github.io/MotionBridge/",
+  "tintColor": "#BC2341",
+  "apps": [
+    {
+      "name": "MotionBridge Standard",
+      "bundleIdentifier": "com.saschagermanyak.MotionBridge.Standard",
+      "developerName": "Sasha",
+      "subtitle": "Pointer, touchpad, keyboard and slides",
+      "localizedDescription": "Point with your phone, use it as a touchpad, type text and advance presentation slides. Pair with the MotionBridge companion on your Mac or Windows PC.",
+      "iconURL": "https://sasha2002s.github.io/MotionBridge/assets/icon.png",
+      "tintColor": "#BC2341",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.870",
+          "buildVersion": "16",
+          "date": "2026-12-18T20:44:35Z",
+          "downloadURL": "https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.870/MotionBridge-iOS.ipa",
+          "size": 2097166,
+          "sha256": "1e526ff819b4bb27181a56e723f05a6495c2f2acb6d1f080c70d0c8efb0708dc",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "Discover nearby MotionBridge devices for a Bluetooth connection.",
+          "NSCameraUsageDescription": "Use the camera to scan a pairing key.",
+          "NSLocalNetworkUsageDescription": "Connect to your computer and discover saved devices on your local network.",
+          "NSMotionUsageDescription": "Read phone orientation to aim your presentation pointer."
+        }
+      }
+    },
+    {
+      "name": "MotionBridge Pro",
+      "bundleIdentifier": "com.saschagermanyak.MotionBridge",
+      "developerName": "Sasha",
+      "subtitle": "Remote control, screen preview and audio",
+      "localizedDescription": "Control your Mac or Windows PC, preview its screen and listen to computer audio. Use your phone as a microphone or share its camera with a compatible companion. Includes the Standard controls.",
+      "iconURL": "https://sasha2002s.github.io/MotionBridge/assets/icon.png",
+      "tintColor": "#BC2341",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.870",
+          "buildVersion": "16",
+          "date": "2026-12-18T20:44:35Z",
+          "downloadURL": "https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.870/MotionBridge-Pro-iOS.ipa",
+          "size": 9265460,
+          "sha256": "96b29abe0ef3a0c048f8b59d8380a1d818d94e2cd2ac7bd311f4dca8f7b6a699",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "Discover nearby MotionBridge devices for a Bluetooth connection.",
+          "NSCameraUsageDescription": "Use the camera for AR tracking, to preview video on this device, or to share live camera video with your computer when you choose.",
+          "NSLocalNetworkUsageDescription": "Find and connect to nearby MotionBridge devices on your local network.",
+          "NSMicrophoneUsageDescription": "Use your iPhone as a microphone for your connected computer when you choose to start it.",
+          "NSMotionUsageDescription": "Read phone orientation to aim your presentation pointer."
+        }
+      }
+    }
+  ],
+  "news": []
+}

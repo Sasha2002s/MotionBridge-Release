@@ -1,0 +1,77 @@
+name: Update AltStore Classic source
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Published release tag (for example v0.870)
+        required: true
+        type: string
+  push:
+    branches: [main]
+    paths:
+      - altstore.json
+      - scripts/altstore.py
+      - scripts/test_altstore.py
+      - .github/workflows/altstore.yml
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          ref: main
+          persist-credentials: false
+      - run: python3 -m unittest discover -s scripts -p 'test_altstore.py'
+      - name: Verify published IPA metadata on source changes
+        if: github.event_name == 'push'
+        run: |
+          set -euo pipefail
+          for tag in $(jq -r '.apps[].versions[0].downloadURL | split("/")[-2]' altstore.json | sort -u); do
+            python3 scripts/altstore.py "$tag" --check
+          done
+
+  publish:
+    needs: verify
+    if: >-
+      (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main') ||
+      (github.event_name == 'release' && !github.event.release.prerelease &&
+       (startsWith(github.event.release.tag_name, 'v') || contains(toJSON(github.event.release.assets.*.name), '.ipa')))
+    permissions:
+      contents: write
+    concurrency:
+      group: motionbridge-altstore
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Inspect public assets and validate the source
+        env:
+          TAG: ${{ inputs.tag || github.event.release.tag_name }}
+        run: python3 scripts/altstore.py "$TAG"
+      - name: Publish only a changed source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- altstore.json; then
+            echo "Source already up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- altstore.json
+          git commit -m "Update AltStore Classic source from verified iOS release"
+          gh auth setup-git
+          git push origin HEAD:main
