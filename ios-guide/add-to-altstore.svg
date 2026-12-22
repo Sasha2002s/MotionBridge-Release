@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="44" viewBox="0 0 196 44" role="img" aria-label="Add to AltStore">
+  <rect x=".5" y=".5" width="195" height="43" rx="11" fill="#171c25" stroke="#ff8a92"/>
+  <path d="M25 10 37 22 25 34 13 22Z M21 22h8m-4-4v8" fill="none" stroke="#ff8a92" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="49" y="28" fill="#fff" font-family="system-ui, sans-serif" font-weight="600" font-size="16">Add to AltStore</text>
+</svg>

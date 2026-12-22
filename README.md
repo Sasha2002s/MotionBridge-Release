@@ -17,6 +17,16 @@ Download the MotionBridge **0.870 public preview** for your phone and computer. 
 
 ## iOS
 
+[![Add to AltStore](ios-guide/add-to-altstore.svg)](https://sasha2002s.github.io/MotionBridge/#altstore)
+
+On iPhone or iPad, tap **Add to AltStore** on the linked page and confirm the MotionBridge source in **AltStore Classic**. Choose **MotionBridge Standard** or **MotionBridge Pro**. Both editions require iOS or iPadOS 17.0 or later. Find future updates under **My Apps**.
+
+If the button doesn’t open Classic, copy the [source URL](https://raw.githubusercontent.com/Sasha2002s/MotionBridge-Release/main/altstore.json) into **Sources → +**. See the [installation guide](ios-guide/) for setup and troubleshooting.
+
+**Already installed manually?** Keep the app installed. You may need to install the same edition once from the source with the same Apple Account and signing team. Back up first and stop if asked to delete the app. **Refresh All** renews the signature. Use **Update** for a new version.
+
+### Manual installation
+
 Download `MotionBridge-iOS.ipa` (Standard) or `MotionBridge-Pro-iOS.ipa`. These preview IPAs need to be signed during installation with your own Apple Account. Follow your chosen tool’s setup guide and enable Developer Mode if prompted.
 
 - [AltStore Classic](https://faq.altstore.io/altstore-classic/your-altstore) offers free sideloading via AltServer. Open **My Apps**, tap **+**, and select the IPA. Use **Refresh All** before expiration.
