@@ -17,6 +17,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.871.5",
+          "buildVersion": "18",
+          "date": "2026-12-23T18:17:10Z",
+          "downloadURL": "https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.871.5/MotionBridge-iOS.ipa",
+          "size": 2098699,
+          "sha256": "081f07d5d9132ef6e7fad1aa678606a783d1be791f513874bf88ac31c37718f3",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Faster reconnection to saved Windows computers, improved connection settings and reliability."
+        },
+        {
           "version": "0.871",
           "buildVersion": "17",
           "date": "2026-12-23T13:01:34Z",
@@ -55,6 +65,16 @@
       "tintColor": "#BC2341",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.871.5",
+          "buildVersion": "18",
+          "date": "2026-12-23T18:17:10Z",
+          "downloadURL": "https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.871.5/MotionBridge-Pro-iOS.ipa",
+          "size": 9343335,
+          "sha256": "bd894045f0203313da002371a8894694e4f3e7faa1c9d7bc2fd30a54c2fb902d",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Improved clipboard sync when returning to MotionBridge, opt-in image clipboard transfers, phone-approved microphone requests, improved clipboard settings and Windows reconnection. Requires a compatible desktop build for new features."
+        },
         {
           "version": "0.871",
           "buildVersion": "17",
