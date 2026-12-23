@@ -17,6 +17,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.871",
+          "buildVersion": "17",
+          "date": "2026-12-23T13:01:34Z",
+          "downloadURL": "https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.871/MotionBridge-iOS.ipa",
+          "size": 2096228,
+          "sha256": "e77200720a17d08fe99a35941ec4f560d27821eb8d1ee0167a250457d4c47659",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.870",
           "buildVersion": "16",
           "date": "2026-12-18T20:44:35Z",
@@ -46,6 +55,15 @@
       "tintColor": "#BC2341",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.871",
+          "buildVersion": "17",
+          "date": "2026-12-23T13:01:34Z",
+          "downloadURL": "https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.871/MotionBridge-Pro-iOS.ipa",
+          "size": 9325925,
+          "sha256": "5185cf6f3df4635b7a805a8f19510c1a67b040350d35b93f0ce6254a9b0f6c0f",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.870",
           "buildVersion": "16",

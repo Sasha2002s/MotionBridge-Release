@@ -1,19 +1,25 @@
 # MotionBridge Downloads
 
-Download the MotionBridge **0.870 public preview** for your phone and computer. Open MotionBridge on both devices and connect them to the same Wi-Fi network. On iPhone, select your computer under **Connection → Nearby computers** and approve the matching code on the computer. On Android, enter the pairing key shown on the computer.
+Download the MotionBridge **0.871 public preview** for your phone and computer. Open MotionBridge on both devices and connect them to the same Wi-Fi network. On iPhone or Android, select your computer under **Connection → Nearby computers**. Approve the request only if the six digits match on both devices.
 
 [View releases](https://github.com/Sasha2002s/MotionBridge-Release/releases) · [MotionBridge website](https://sasha2002s.github.io/MotionBridge/)
 
-> **Android upgrade warning** — Both 0.870 APKs use a new signing key. If you have an earlier version, back up your data before uninstalling it. Uninstalling may erase local data and saved pairings.
+> **Android upgrade warning** — Both 0.871 editions use a different signing key from 0.870. Back up your data before uninstalling 0.870. Uninstalling can erase settings and saved pairings.
 
 | Platform | Download |
 | --- | --- |
-| iOS | [Standard IPA](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.870/MotionBridge-iOS.ipa) · [Pro IPA](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.870/MotionBridge-Pro-iOS.ipa) · [Installation guide](ios-guide/) |
-| Android | [Standard APK](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.870/MotionBridge-Android.apk) · [Pro APK](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.870/MotionBridge-Pro-Android.apk) |
-| macOS | [Universal ZIP for Apple silicon and Intel](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.870/MotionBridge-macOS-Preview.zip) |
-| Windows x64 | [Complete ZIP](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.870/MotionBridge-Windows-x64.zip) · [Standalone EXE for basic control](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.870/MotionBridge-Windows-x64.exe) |
+| iOS | [Standard IPA](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.871/MotionBridge-iOS.ipa) · [Pro IPA](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.871/MotionBridge-Pro-iOS.ipa) · [Installation guide](ios-guide/) |
+| Android | [Standard APK](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.871/MotionBridge-Android.apk) · [Pro APK](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.871/MotionBridge-Pro-Android.apk) |
+| macOS | [Universal ZIP for Apple silicon and Intel](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.871/MotionBridge-macOS-Preview.zip) |
+| Windows x64 | [Complete ZIP](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.871/MotionBridge-Windows-x64.zip) · [Standalone EXE for basic control](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.871/MotionBridge-Windows-x64.exe) |
 
-[Download all four platforms](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.870/MotionBridge-Downloads.zip) · [SHA-256 checksums](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.870/SHA256SUMS.txt)
+[Download all four platforms](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.871/MotionBridge-Downloads.zip) · [SHA-256 checksums](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.871/SHA256SUMS.txt)
+
+## Clipboard sharing
+
+With 0.871 on both devices, you can share text and links between saved computers or with a phone running Pro. Reconnect using a saved pairing. Enable **Clipboard sharing** on both ends under **Connection → Clipboard** on the host computer and **Settings → Clipboard** on the phone. For a computer-to-computer connection, use the viewer’s **Clipboard** panel.
+
+Allow sending only to devices you trust. A device with that permission can request your clipboard. Use **Send clipboard** or **Get clipboard** to transfer text. **Paste remotely** also pastes into the focused computer app.
 
 ## iOS
 
