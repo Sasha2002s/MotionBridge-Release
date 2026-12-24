@@ -17,6 +17,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.872",
+          "buildVersion": "20",
+          "date": "2026-12-24T12:53:09Z",
+          "downloadURL": "https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.872/MotionBridge-iOS.ipa",
+          "size": 2241018,
+          "sha256": "f4bb16544fb6fbaafbef9cd63f607158ab284b62dfdfb60d274bb41a90cb2c03",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Optional Live Activity showing the connected computer and connection status, with a disconnect control on the Lock Screen or Dynamic Island. Keep the activity extension when signing if your account supports it."
+        },
+        {
           "version": "0.871.5",
           "buildVersion": "18",
           "date": "2026-12-23T18:17:10Z",
@@ -65,6 +75,16 @@
       "tintColor": "#BC2341",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.872",
+          "buildVersion": "20",
+          "date": "2026-12-24T12:53:09Z",
+          "downloadURL": "https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.872/MotionBridge-Pro-iOS.ipa",
+          "size": 9452964,
+          "sha256": "28c3a17ca756fa6c2f7a700fea5ba3c82a57082bd1e2094d66b530608d836f70",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Optional Live Activities with supported media and permission-based clipboard controls; simplified microphone controls and meter; shortcut to iOS paste permission settings. Keep the widget extension when signing if your account supports it."
+        },
         {
           "version": "0.871.5",
           "buildVersion": "18",
