@@ -17,6 +17,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.875",
+          "buildVersion": "25",
+          "date": "2026-12-25T15:44:11Z",
+          "downloadURL": "https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.875/MotionBridge-iOS.ipa",
+          "size": 2527269,
+          "sha256": "788bfd780e309f50d9bd649fe41b75749550f3f07dbb256c420473044cb1120f",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Version update to match the computer and Android apps. No new features on iPhone and iPad."
+        },
+        {
           "version": "0.874",
           "buildVersion": "24",
           "date": "2026-12-25T03:56:39Z",
@@ -85,6 +95,16 @@
       "tintColor": "#BC2341",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.875",
+          "buildVersion": "25",
+          "date": "2026-12-25T15:44:11Z",
+          "downloadURL": "https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.875/MotionBridge-Pro-iOS.ipa",
+          "size": 9899303,
+          "sha256": "d6306ffc7a01d97bd77a2ef29d6ef564d09826f6e4177e17009dc42121d226d8",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Version update to match the computer and Android apps. No new features on iPhone and iPad."
+        },
         {
           "version": "0.874",
           "buildVersion": "24",
