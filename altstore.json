@@ -17,6 +17,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.874",
+          "buildVersion": "24",
+          "date": "2026-12-25T03:56:39Z",
+          "downloadURL": "https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.874/MotionBridge-iOS.ipa",
+          "size": 2525745,
+          "sha256": "9ae1f9e82a114e069e9f5f9fb33fa0b454b67262253bcc7c244f11b0a97c2617",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Russian and Ukrainian, more complete translations, and more reliable Local Wi-Fi and Internet connections to Windows PCs."
+        },
+        {
           "version": "0.872",
           "buildVersion": "20",
           "date": "2026-12-24T12:53:09Z",
@@ -75,6 +85,16 @@
       "tintColor": "#BC2341",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.874",
+          "buildVersion": "24",
+          "date": "2026-12-25T03:56:39Z",
+          "downloadURL": "https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.874/MotionBridge-Pro-iOS.ipa",
+          "size": 9894135,
+          "sha256": "9c88c5b4b4642ff0b2ba97f33f6733332bb2ab3c050902a371bdca0c3e437b89",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Phone camera up to 60 FPS with front and back camera, mirroring and buffer settings, and no slowdown while previewing. Microphone presets and buffer on the phone, and quick restart. Russian and Ukrainian. More reliable Local Wi-Fi and Internet connections to Windows PCs. Watch mode is removed."
+        },
         {
           "version": "0.872",
           "buildVersion": "20",
