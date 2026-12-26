@@ -17,6 +17,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.878",
+          "buildVersion": "28",
+          "date": "2026-12-26T04:03:50Z",
+          "downloadURL": "https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.878/MotionBridge-iOS.ipa",
+          "size": 2774134,
+          "sha256": "7bf202704a22378342d8e02155cf10cc6923a7332e77bf159858fef1d51d4967",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Restart, sleep or shut down your Windows PC, and switch between or open its apps from your phone. Slides and microphone have a new look, and more buttons and gestures vibrate."
+        },
+        {
           "version": "0.877",
           "buildVersion": "27",
           "date": "2026-12-26T03:10:02Z",
@@ -115,6 +125,16 @@
       "tintColor": "#BC2341",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.878",
+          "buildVersion": "28",
+          "date": "2026-12-26T04:03:50Z",
+          "downloadURL": "https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.878/MotionBridge-Pro-iOS.ipa",
+          "size": 10323739,
+          "sha256": "a6698c2c3f93dd341619ca58ce22dd06596cd7568a6b229d3944445e96f0cb65",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Restart, sleep or shut down your Windows PC, and switch between or open its apps from your phone. Slides and microphone have a new look, and more buttons and gestures vibrate. Also new: open the video of a player in screen preview, choose the skip time, turn on computer sound from the media controls, and use the clipboard while Picture in Picture is open."
+        },
         {
           "version": "0.877",
           "buildVersion": "27",
