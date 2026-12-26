@@ -17,6 +17,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.877",
+          "buildVersion": "27",
+          "date": "2026-12-26T03:10:02Z",
+          "downloadURL": "https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.877/MotionBridge-iOS.ipa",
+          "size": 2670758,
+          "sha256": "ef7364856ea96520286c40758a5c593af8e09f7b859db850a54673f9519bc68a",
+          "minOSVersion": "17.0",
+          "localizedDescription": "New touch and touchpad modes with pinch zoom in screen preview, up to 120 FPS from Windows, and an upright camera on iPhone 17. Live Activities have a new look and stay after you leave the app."
+        },
+        {
           "version": "0.876",
           "buildVersion": "26",
           "date": "2026-12-25T22:22:09Z",
@@ -105,6 +115,16 @@
       "tintColor": "#BC2341",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.877",
+          "buildVersion": "27",
+          "date": "2026-12-26T03:10:02Z",
+          "downloadURL": "https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.877/MotionBridge-Pro-iOS.ipa",
+          "size": 10192428,
+          "sha256": "f96f96b3d0464bae7b15ea3d4339f8c2aacf07d80b949a45b05b08a0f00f0df7",
+          "minOSVersion": "17.0",
+          "localizedDescription": "New touch and touchpad modes with pinch zoom in screen preview, up to 120 FPS from Windows, and an upright camera on iPhone 17. Live Activities have a new look and stay after you leave the app. Also new: the phone as a second Windows display, and an optional background connection."
+        },
         {
           "version": "0.876",
           "buildVersion": "26",
