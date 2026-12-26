@@ -17,6 +17,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.879",
+          "buildVersion": "29",
+          "date": "2026-12-26T05:47:51Z",
+          "downloadURL": "https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.879/MotionBridge-iOS.ipa",
+          "size": 2812747,
+          "sha256": "ae4c44dcf8ebc79b394d4dcba453cdb1c1712c25972f557040933db838417cbb",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Hold Delete or an arrow key to repeat it, close or minimize windows of your Windows PC, and turn the presentation black and back."
+        },
+        {
           "version": "0.878",
           "buildVersion": "28",
           "date": "2026-12-26T04:03:50Z",
@@ -126,6 +136,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.879",
+          "buildVersion": "29",
+          "date": "2026-12-26T05:47:51Z",
+          "downloadURL": "https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.879/MotionBridge-Pro-iOS.ipa",
+          "size": 10394663,
+          "sha256": "64db360560236765c87284796b8949fd229ed89cf1d34d0aefa64e12f4ec634b",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Hold Delete or an arrow key to repeat it, close or minimize windows of your Windows PC, and turn the presentation black and back. Also new: save a screenshot from the screen preview, open the keyboard automatically when you tap a text field, open apps straight in the preview, and add widgets for the camera, microphone and apps."
+        },
+        {
           "version": "0.878",
           "buildVersion": "28",
           "date": "2026-12-26T04:03:50Z",
@@ -221,7 +241,8 @@
           "NSCameraUsageDescription": "Use the camera for AR tracking, to preview video on this device, or to share live camera video with your computer when you choose.",
           "NSLocalNetworkUsageDescription": "Find and connect to nearby MotionBridge devices on your local network.",
           "NSMicrophoneUsageDescription": "Use your iPhone as a microphone for your connected computer when you choose to start it.",
-          "NSMotionUsageDescription": "Read phone orientation to aim your presentation pointer."
+          "NSMotionUsageDescription": "Read phone orientation to aim your presentation pointer.",
+          "NSPhotoLibraryAddUsageDescription": "Save screenshots of the computer preview to your photo library when you take one."
         }
       }
     }
