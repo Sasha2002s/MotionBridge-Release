@@ -17,6 +17,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.880",
+          "buildVersion": "30",
+          "date": "2026-12-26T07:38:35Z",
+          "downloadURL": "https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.880/MotionBridge-iOS.ipa",
+          "size": 2859301,
+          "sha256": "5e6e4b3df7f946d363ce1b487e197bf6d7be4cff8de88dac18f6b2ac35e7fa8c",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Drag on the touchpad: hold your finger still until the phone vibrates, then move it. The Live Activity has a new look with a clearer Dynamic Island."
+        },
+        {
           "version": "0.879",
           "buildVersion": "29",
           "date": "2026-12-26T05:47:51Z",
@@ -136,6 +146,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.880",
+          "buildVersion": "30",
+          "date": "2026-12-26T07:38:35Z",
+          "downloadURL": "https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.880/MotionBridge-Pro-iOS.ipa",
+          "size": 10565330,
+          "sha256": "db9abc09a7fd32d469019e972880a785dc5f3c0bce315d501eb9109c66adc23d",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Drag on the touchpad: hold your finger still until the phone vibrates, then move it. The Live Activity has a new look with a clearer Dynamic Island. Also new: sign in to websites on your Windows PC with a passkey on your phone, lock and unlock the PC, send copied photos to the computer, and choose where screenshots go."
+        },
+        {
           "version": "0.879",
           "buildVersion": "29",
           "date": "2026-12-26T05:47:51Z",
@@ -239,6 +259,7 @@
         "privacy": {
           "NSBluetoothAlwaysUsageDescription": "Discover nearby MotionBridge devices for a Bluetooth connection.",
           "NSCameraUsageDescription": "Use the camera for AR tracking, to preview video on this device, or to share live camera video with your computer when you choose.",
+          "NSFaceIDUsageDescription": "Confirm that it is you before a passkey is used or your computer is unlocked.",
           "NSLocalNetworkUsageDescription": "Find and connect to nearby MotionBridge devices on your local network.",
           "NSMicrophoneUsageDescription": "Use your iPhone as a microphone for your connected computer when you choose to start it.",
           "NSMotionUsageDescription": "Read phone orientation to aim your presentation pointer.",
