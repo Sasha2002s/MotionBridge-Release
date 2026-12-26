@@ -17,6 +17,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.881",
+          "buildVersion": "31",
+          "date": "2026-12-26T14:49:48Z",
+          "downloadURL": "https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.881/MotionBridge-iOS.ipa",
+          "size": 2890389,
+          "sha256": "f81e0825f14b568d367913ca1c1a28f7328aeaa7a49cf4bd5d13cfc7a09cefd7",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Switch between Local Wi-Fi, USB and Internet without interrupting the session. If the cable is pulled out or Wi-Fi drops, the phone continues with a Windows PC over another connection. The settings now show the build number."
+        },
+        {
           "version": "0.880",
           "buildVersion": "30",
           "date": "2026-12-26T07:38:35Z",
@@ -145,6 +155,16 @@
       "tintColor": "#BC2341",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.881",
+          "buildVersion": "31",
+          "date": "2026-12-26T14:49:48Z",
+          "downloadURL": "https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.881/MotionBridge-Pro-iOS.ipa",
+          "size": 10623887,
+          "sha256": "4ff87addf13b2851f3fdf1c5fa487a7cac3dd187aaa65d28ad88a5b871b56285",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Switch between Local Wi-Fi, USB and Internet while the microphone, computer sound and screen keep running. Also new: clearer microphone sound with a Windows PC, a clipboard that shares new copies by itself, and a phone camera that stays on behind other apps."
+        },
         {
           "version": "0.880",
           "buildVersion": "30",

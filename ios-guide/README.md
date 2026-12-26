@@ -47,12 +47,12 @@ Older instructions showed how to create a temporary folder for IPA downloads. Sk
 
 ## Manual IPA installation
 
-If you prefer manual installation, download one of the 0.880 IPAs below on your iPhone or iPad and save it to **Files**.
+If you prefer manual installation, download one of the 0.881 IPAs below on your iPhone or iPad and save it to **Files**.
 
 | Edition | Download |
 | --- | --- |
-| Standard | [MotionBridge-iOS.ipa](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.880/MotionBridge-iOS.ipa) |
-| Pro | [MotionBridge-Pro-iOS.ipa](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.880/MotionBridge-Pro-iOS.ipa) |
+| Standard | [MotionBridge-iOS.ipa](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.881/MotionBridge-iOS.ipa) |
+| Pro | [MotionBridge-Pro-iOS.ipa](https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.881/MotionBridge-Pro-iOS.ipa) |
 
 Connect to your local AltServer or use Wi-Fi and LocalDevVPN for Remote AltServer. Open **AltStore Classic → My Apps**, tap **+**, and select the downloaded IPA. Continue refreshing before expiry.
 
