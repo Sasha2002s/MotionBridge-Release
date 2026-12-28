@@ -17,6 +17,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.882",
+          "buildVersion": "32",
+          "date": "2026-12-28T20:52:25Z",
+          "downloadURL": "https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.882/MotionBridge-iOS.ipa",
+          "size": 3024141,
+          "sha256": "d155a30a747460884f0b83a0642de1cdbb16c8af40e8d207549a2ef67317cf07",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.881",
           "buildVersion": "31",
           "date": "2026-12-26T14:49:48Z",
@@ -156,6 +165,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.882",
+          "buildVersion": "32",
+          "date": "2026-12-28T20:52:25Z",
+          "downloadURL": "https://github.com/Sasha2002s/MotionBridge-Release/releases/download/v0.882/MotionBridge-Pro-iOS.ipa",
+          "size": 11413628,
+          "sha256": "2215e3816466b37e3b1e377d4bebdd9dec811f50000e8e54226ff9bbe555f591",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.881",
           "buildVersion": "31",
           "date": "2026-12-26T14:49:48Z",
@@ -282,7 +300,7 @@
           "NSFaceIDUsageDescription": "Confirm that it is you before a passkey is used or your computer is unlocked.",
           "NSLocalNetworkUsageDescription": "Find and connect to nearby MotionBridge devices on your local network.",
           "NSMicrophoneUsageDescription": "Use your iPhone as a microphone for your connected computer when you choose to start it.",
-          "NSMotionUsageDescription": "Read phone orientation to aim your presentation pointer.",
+          "NSMotionUsageDescription": "Read phone orientation to aim your presentation pointer, and count your steps to lock your computer when you walk away, if you turn that on.",
           "NSPhotoLibraryAddUsageDescription": "Save screenshots of the computer preview to your photo library when you take one."
         }
       }
